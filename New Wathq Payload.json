@@ -1,0 +1,179 @@
+
+{
+  "crNationalNumber": "7032381233",
+  "crNumber": "1010848512",
+  "versionNo": 4,
+  "name": "شركة ازل الارض للصناعة شركة شخص واحد",
+  "nameLangId": 1,
+  "nameLangDesc": "اللغة العربية",
+  "crCapital": 100000,
+  "companyDuration": 99,
+  "isMain": true,
+  "issueDateGregorian": "2022-12-20",
+  "issueDateHijri": "26-05-1444",
+  "mainCrNationalNumber": null,
+  "mainCrNumber": null,
+  "inLiquidationProcess": false,
+  "hasEcommerce": false,
+  "headquarterCityId": 3,
+  "headquarterCityName": "الرياض",
+  "isLicenseBased": false,
+  "licenseIssuerNationalNumber": null,
+  "licenseIssuerName": null,
+  "partnersNationalityId": 1,
+  "partnersNationalityName": "سعودية",
+  "entityType": {
+    "id": 1,
+    "name": "شركة",
+    "formId": 1,
+    "formName": "ذات مسؤولية محدودة",
+    "characters": [
+      {
+        "id": 1,
+        "name": "شخص واحد"
+      }
+    ]
+  },
+  "status": {
+    "id": 1,
+    "name": "نشط",
+    "confirmationDate": {
+      "gregorian": "2026-12-10",
+      "hijri": "01-07-1448"
+    },
+    "reactivationDate": {},
+    "suspensionDate": {},
+    "deletionDate": {}
+  },
+  "contactInfo": {
+    "phoneNo": "0126077795",
+    "mobileNo": "00966509007556",
+    "email": "tishansaleh1@gmail.com",
+    "websiteUrl": null
+  },
+  "eCommerce": {},
+  "capital": {
+    "currencyId": 1,
+    "currencyName": "ريال سعودي",
+    "contributionCapital": {
+      "typeId": 1,
+      "typeName": "نقدي",
+      "cashCapital": 100000,
+      "inKindCapital": 0,
+      "contributionValue": 5000,
+      "totalCashContribution": 20,
+      "totalInKindContribution": 0
+    },
+    "stockCapital": {}
+  },
+  "fiscalYear": {
+    "isFirst": null,
+    "calendarTypeId": 2,
+    "calendarTypeName": "ميلادي",
+    "endMonth": 12,
+    "endDay": 31,
+    "endYear": null
+  },
+  "parties": [
+    {
+      "name": "صالح عبدالله صالح الغامدي",
+      "typeId": 1,
+      "typeName": "فرد سعودي",
+      "identity": {
+        "id": "1135018636",
+        "typeId": 1,
+        "typeName": "هوية وطنية"
+      },
+      "partnership": [
+        {
+          "id": 1,
+          "name": "شريك برأس المال"
+        }
+      ],
+      "partnerShare": {
+        "cashContributionCount": 20,
+        "inKindContributionCount": 0,
+        "totalContributionCount": 20
+      },
+      "nationality": {
+        "id": 113,
+        "name": "السعودية"
+      },
+      "crNumber": null,
+      "licenseNo": null
+    }
+  ],
+  "management": {
+    "structureId": 1,
+    "structureName": "مدير",
+    "managers": [
+      {
+        "name": "صالح عبدالله صالح الغامدي",
+        "typeId": 1,
+        "typeName": "فرد سعودي",
+        "isLicensed": false,
+        "identity": {
+          "id": "1135018636",
+          "typeId": 1,
+          "typeName": "هوية وطنية"
+        },
+        "nationality": {
+          "id": 113,
+          "name": "السعودية"
+        },
+        "positions": []
+      }
+    ]
+  },
+  "liquidators": [],
+  "activities": [
+    {
+      "id": "072901",
+      "name": "تعدين خامات المعادن غير الحديدية  يشمل  الألمنيوم والنحاس والرصاص"
+    },
+    {
+      "id": "072902",
+      "name": "تعدين خامات المعادن الثمينة المنتمية الى مجموعة الذهب والفضة والبلاتين"
+    },
+    {
+      "id": "081001",
+      "name": "تشغيل المحاجر"
+    },
+    {
+      "id": "081003",
+      "name": "تشغيل مناجم الرمال أو الحصباء  يشمل  الكسارات"
+    },
+    {
+      "id": "089901",
+      "name": "التعدين باستغلال المحاجر للحصول على  الاسفلت والقار والبيوتمين الصلب الطبيعي"
+    },
+    {
+      "id": "089902",
+      "name": "التعدين باستغلال المحاجر للحصول على  الاحجار الكريمة الكوارتز  الميكا"
+    },
+    {
+      "id": "099011",
+      "name": "الحفر الاختباري المتعلق بالاستكشافات المعدنية والفلزات الثمينة"
+    },
+    {
+      "id": "239951",
+      "name": "العمليات المنفذة على الرمل ويشمل الطحن والتنظيف"
+    },
+    {
+      "id": "242011",
+      "name": "انتاج المعادن الثمينة الخام من الذهب"
+    },
+    {
+      "id": "242012",
+      "name": "انتاج المعادن الثمينة الخام من الفضة"
+    },
+    {
+      "id": "711020",
+      "name": "أنشطة المسح والاستكشاف الجيولوجى والتنقيب"
+    },
+    {
+      "id": "712032",
+      "name": "مختبرات المنتجات الكيميائية والبترولية (المواد الغير عضوية مثل فحص الذهب والاحجار الكريمة)"
+    }
+  ]
+}`
