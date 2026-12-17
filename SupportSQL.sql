@@ -174,4 +174,4 @@ join OSUSR_ZKU_PROFILE  on OSUSR_ZKU_PROFILECOMPANY.PROFILEID =  OSUSR_ZKU_PROFI
 --WHERE ObjectId LIKE '%.0';
 
 
- 
+ Mohammad Nabi's changes 
